@@ -1,0 +1,28 @@
+.experiences {
+  padding: 96px 16px;
+}
+
+.experiences__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.experiences__heading {
+  margin: 0 0 32px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-size: clamp(30px, 3.6vw, 48px);
+}
+
+.experiences__headingMuted {
+  color: hsl(var(--muted-foreground));
+}
+
+.experiences__headingPrimary {
+  color: hsl(var(--primary));
+}
+
+.experiences__list {
+  display: grid;
+  gap: 14px;
+}

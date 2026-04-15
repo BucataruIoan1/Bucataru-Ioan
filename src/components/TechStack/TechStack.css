@@ -1,0 +1,62 @@
+.techstack {
+  width: 160px;
+  height: 140px;
+  border-radius: 16px;
+  padding: 18px 16px 14px;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: center;
+  gap: 10px;
+  transition: transform 220ms ease, border-color 220ms ease, background 220ms ease;
+  border: 1px solid hsl(var(--border));
+}
+
+.techstack__icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  color: var(--tech-accent, hsl(var(--primary)));
+}
+
+.techstack__icon svg {
+  width: 56px;
+  height: 56px;
+  display: block;
+}
+
+.techstack__icon img {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+.techstack__label {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: hsl(var(--muted-foreground));
+  text-align: center;
+}
+
+.techstack:hover {
+  transform: translateY(-4px);
+  border-color: hsl(var(--primary) / 0.5);
+  background: hsl(var(--card) / 0.62);
+}
+
+@media (max-width: 420px) {
+  .techstack {
+    width: 140px;
+    height: 130px;
+  }
+  .techstack__icon,
+  .techstack__icon svg {
+    width: 52px;
+    height: 52px;
+  }
+  .techstack__icon img {
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,135 @@
+.collaborations {
+  padding: 96px 16px 72px;
+  min-height: calc(100vh - 92px);
+  text-align: center;
+  scroll-margin-top: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.collaborations__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.collaborations__heading {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-size: clamp(30px, 3.6vw, 48px);
+}
+
+.collaborations__headingMuted {
+  color: hsl(var(--muted-foreground));
+}
+
+.collaborations__headingPrimary {
+  color: hsl(var(--primary));
+}
+
+.collaborations__subtitle {
+  margin: 14px auto 0;
+  max-width: 620px;
+  font-size: 14px;
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+.collaborations__cards {
+  margin: 34px auto 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  max-width: 520px;
+}
+
+@media (min-width: 640px) {
+  .collaborations__cards {
+    grid-template-columns: 1fr 1fr;
+    max-width: 740px;
+  }
+}
+
+.collaborations__card {
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: transform 220ms ease, border-color 220ms ease, background 220ms ease;
+}
+
+.collaborations__card:hover {
+  transform: translateY(-3px);
+  border-color: hsl(var(--primary) / 0.35);
+  background: hsl(var(--card) / 0.6);
+}
+
+.collaborations__cardIcon {
+  width: 18px;
+  height: 18px;
+  color: hsl(var(--primary));
+  display: grid;
+  place-items: center;
+}
+
+.collaborations__cardIcon svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.collaborations__cardText {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: hsl(var(--foreground));
+  opacity: 0.9;
+}
+
+.collaborations__location {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: hsl(var(--muted-foreground));
+  font-size: 12px;
+}
+
+.collaborations__locationIcon {
+  width: 16px;
+  height: 16px;
+  color: hsl(var(--muted-foreground));
+  display: grid;
+  place-items: center;
+}
+
+.collaborations__locationIcon svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.collaborations__links {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.collaborations__link {
+  text-decoration: none;
+  color: hsl(var(--muted-foreground));
+  transition: color 160ms ease;
+}
+
+.collaborations__link:hover {
+  color: hsl(var(--primary));
+}
