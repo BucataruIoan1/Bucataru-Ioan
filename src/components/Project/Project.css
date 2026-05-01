@@ -168,3 +168,7 @@
 .project__arrow {
   font-size: 14px;
 }
+
+.project__image[alt="Flori de Producator preview"] {
+    object-position: 10% center;
+}

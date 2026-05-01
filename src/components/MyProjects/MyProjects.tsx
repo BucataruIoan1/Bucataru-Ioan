@@ -1,6 +1,7 @@
 import Project from '@/components/Project/Project'
 import eleganceImg from '@/assets/images/Elegance.png'
 import explorationOfMarsImg from '@/assets/images/exploration-of-mars.png'
+import floriDeProducatorImg from '@/assets/images/flori-de-producator.png'
 import scoalaDomnitaImg from '@/assets/images/scoala-domnita.png'
 import taskManagerImg from '@/assets/images/task-manager.png'
 import './MyProjects.css'
@@ -17,6 +18,14 @@ type ProjectData = {
 }
 
 const projects: ProjectData[] = [
+  {
+    title: 'Flori de Producator',
+    description: 'A floral e-commerce platform with a clean and modern design.',
+    href: 'https://flori-de-producator.netlify.app/',
+    imageSrc: floriDeProducatorImg,
+    imageAlt: 'Flori de Producator preview',
+    tags: ['React', 'TypeScript', 'HTML', 'CSS'],
+  },
   {
     title: 'Elegance',
     description: 'A sleek and elegant web application with a refined design.',

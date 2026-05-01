@@ -5,10 +5,12 @@
     "useDefineForClassFields": true,
     "lib": ["ES2023", "DOM", "DOM.Iterable"],
     "module": "ESNext",
-    "baseUrl": ".",
+
     "paths": {
-      "@/*": ["src/*"]
+      // 2. Modifică aici să înceapă cu "./"
+      "@/*": ["./src/*"] 
     },
+    
     "types": ["vite/client"],
     "skipLibCheck": true,
 

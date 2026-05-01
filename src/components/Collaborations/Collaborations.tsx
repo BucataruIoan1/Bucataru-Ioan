@@ -8,12 +8,12 @@ export default function Collaborations() {
     <section id="contact" className="collaborations" aria-label="Collaborations">
       <div className="collaborations__container">
         <h2 className="collaborations__heading">
-          <span className="collaborations__headingMuted">Disponibil pentru</span>{' '}
-          <span className="collaborations__headingPrimary">Colaborări</span>
+          <span className="collaborations__headingMuted">Available for</span>{' '}
+          <span className="collaborations__headingPrimary">Collaboration</span>
         </h2>
 
         <p className="collaborations__subtitle">
-          Ai un proiect interesant? Trimite-mi un mesaj și hai să discutăm!
+          Have an interesting project? Send me a message and let&apos;s talk!
         </p>
 
         <div className="collaborations__cards">
@@ -44,7 +44,7 @@ export default function Collaborations() {
               <circle cx="12" cy="10" r="2.5" />
             </svg>
           </span>
-          <span>Iași, România</span>
+          <span>Iași, Romania</span>
         </div>
 
         <div className="collaborations__links">

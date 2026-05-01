@@ -11,7 +11,7 @@ export default function Footer() {
           </span>
         </span>
         <span className="footer__copy">
-          © {new Date().getFullYear()} Ioan Bucataru. Toate drepturile rezervate.
+          © {new Date().getFullYear()} Ioan Bucataru. All rights reserved.
         </span>
       </div>
     </footer>
