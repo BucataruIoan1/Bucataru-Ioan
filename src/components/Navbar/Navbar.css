@@ -144,6 +144,11 @@
 }
 
 @media (max-width: 899px) {
+  .navbar__menuButton {
+    grid-column: 3;
+    justify-self: end;
+  }
+
   .navbar__links {
     position: fixed;
     top: 72px;
